@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme {
+  --color-blush: #fff5f8; --color-petal: #ffe3ec; --color-rosa: #f7a6c2; --color-rosa-deep: #c2185b;
+  --color-ink: #4a2c38; --color-soft: #8f6b7a;
+  --font-serif: "Playfair Display", Georgia, serif; --font-sans: "Quicksand", system-ui, sans-serif;
+}
+body { font-family: var(--font-sans); color: var(--color-ink); min-height: 100vh;
+  background: radial-gradient(circle at 15% 0%, #ffd9e6 0, transparent 45%), radial-gradient(circle at 90% 30%, #ffeaf1 0, transparent 40%), var(--color-blush); }
+:focus-visible { outline: 2px solid var(--color-rosa-deep); outline-offset: 3px; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .6s ease both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
